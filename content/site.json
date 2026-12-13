@@ -6,9 +6,12 @@
   "orcid": "0009-0009-0930-7790",
   "heroKicker": "Planetary science · Astronomy · Technology",
   "heroTitle": "Science, Technology & Art",
-  "heroLead": "I am a STEM researcher working across planetary sciences, astronomy and technology. Alongside my institutional work I take on freelance projects, which lets me collaborate with people all over the world.",
-  "about": "If you would like to collaborate on a scientific paper, develop a STEM project, or simply talk about science, get in touch. Every observation here was made, photographed and written up first-hand.",
-  "stats": [
+  "heroLead": "I am a STEM researcher working across Planetary Sciences, Astronomy and Technology. I hold a PhD in Astrophysics focus on Planetary Sciences and Space Exploration.
+  My scientific background allows me to work comfortably across different disciplines, connecting ideas and approaches from diverse fields.",
+"about": "Alongside my research activities, I have a strong interest in teaching and science education. I believe that sharing knowledge and inspiring scientific curiosity are essential parts of scientific progress.
+  My interdisciplinary scientific training allows me to explore different areas of knowledge. Also, I am interesting in meeting people from around of the world" 
+  
+  collaborate on diverse projects and apply scientific reasoning to a wide range of challenges. If you would like to collaborate on scientific research, develop a STEM project or discuss science, please get in touch."": [
     {
       "value": "MSL",
       "label": "Mars Science Laboratory team member"
