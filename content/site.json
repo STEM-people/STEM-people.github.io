@@ -8,7 +8,7 @@
   "heroTitle": "Science, Technology & Art",
   "heroLead": "I am a STEM researcher working across Planetary Sciences, Astronomy and Technology. I hold a PhD in Astrophysics focus on Planetary Sciences and Space Exploration",
   "about": "My scientific background allows me to work comfortably across different disciplines, connecting ideas and approaches from diverse fields.",
- 
+   "stats": [
       "value": "MSL",
       "label": "Mars Science Laboratory team member"
     },
